@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>OPEN_WEATHER_API_KEY</key>
+	<string>f2b8003f402687bf399a1930f3462721</string>
+	<key>SUPABASE_ANON_KEY</key>
+	<string>sb_secret_bMvAdjlGMhw4uCbRJrXT-g_n39F-kz6</string>
+	<key>SUPABASE_URL</key>
+	<string>https://ynnledgkdbaonievepil.supabase.co</string>
+</dict>
+</plist>
